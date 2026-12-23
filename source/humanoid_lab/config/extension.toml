@@ -1,0 +1,22 @@
+[package]
+
+version = "0.1.0"
+
+category = "isaaclab"
+readme = "README.md"
+
+title = "Humanoid-Lab"
+author = "Humanoid-Gym Migration"
+maintainer = "Humanoid-Gym Migration"
+description = "Humanoid-Lab: IsaacLab 3.0 fork of Humanoid-Gym (XBot-L PPO)"
+repository = "https://github.com/roboterax/humanoid-gym"
+keywords = ["extension", "isaaclab", "humanoid", "locomotion"]
+
+[dependencies]
+"isaaclab" = {}
+"isaaclab_physx" = {}
+"isaaclab_rl" = {}
+"isaaclab_tasks" = {}
+
+[[python.module]]
+name = "humanoid_lab"
